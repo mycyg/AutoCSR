@@ -1,5 +1,7 @@
 # AutoCSR
 
+[简体中文](./README.zh-CN.md) · **English**
+
 [![Release](https://img.shields.io/github/v/release/mycyg/AutoCSR)](https://github.com/mycyg/AutoCSR/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Tests](https://img.shields.io/badge/e2e-22%20passing-brightgreen)](./scripts)
