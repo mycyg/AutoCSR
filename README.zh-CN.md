@@ -39,7 +39,7 @@ Windows PowerShell 下，可用 `python -m venv backend/.venv` 创建虚拟环�
 
 ```bash
 cd frontend
-npm ci
+npm install
 npm run dev
 ```
 
